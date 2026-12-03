@@ -37,6 +37,7 @@ website:
         contents:
           - href: open-research-principles/reproducibility-replicability/index.qmd
           - href: open-research-principles/credible-research/index.qmd
+          - href: open-research-principles/preregistration-part-I/index.qmd
           - href: open-research-principles/preregistration-part-II/index.qmd
       - section: "Open Research Tools"
         contents:
