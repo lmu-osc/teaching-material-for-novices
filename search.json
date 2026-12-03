@@ -183,6 +183,363 @@
     ]
   },
   {
+    "objectID": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#prerequisites",
+    "href": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#prerequisites",
+    "title": "Preregistration part I: introduction and how to guide",
+    "section": "Prerequisites",
+    "text": "Prerequisites\n\n\n\n\n\n\nImportant\n\n\nBefore completing this session, please carefully read about the prerequisites.\n\n\n\n\n\n\n\nPrerequisite\nDescription\nLink/Where to find it\n\n\n\n\nCredible research\nIntroduction to concepts such as replicability, reproducibility as part of credible research\nAccess here\n\n\n\n\n\n\n\n\n\n\nAdd references in the footer.\n\n\nPresenter Notes: These are the presenter notes. You will a script for the presenter for every slide. In presentation mode, your audience will not be able to see these presenter notes, they are only visible to the presenter.\nAdd the script for this slide.\nInstructor Notes: There are also instructor notes. For some slides, there will be pedagogical tips, suggestons for acitivities and troubleshooting tips for issues your audience might run into. You can find these notes underneath the speaker notes.\nThese are the prerequisites for this topic. Before you get started on this topic with your audience, you need to ensure that the audience fulfills these criteria. Outline any essential prerequisites (software, tools, other sessions etc.) here in table format. If you prefer bullet points to list the prerequisites, delete the table and use bullet points instead.\nAccessibility Tips: Where applicable, this is a space to add any tips you may have to facilitate the accessibility of your slides and activities."
+  },
+  {
+    "objectID": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#questions-from-the-previous-session",
+    "href": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#questions-from-the-previous-session",
+    "title": "Preregistration part I: introduction and how to guide",
+    "section": "Questions from the previous session",
+    "text": "Questions from the previous session\n\nWhat are your open questions regarding the Credible Research session?\n\n\nPresenter Notes: As a reminder we are building on from the previous session on credible research with a focus of how preregistration can contribute to more transparent, rigorous and credible research.\nWhat are your questions?\nInstructor Notes: This first slide is dedicated to clarifying questions from the previous session and/or to discuss assignments.\n\nAdditional slides may need to be added depending on the nature of the homework assignments.\nCritical for the learning process to ensure that learners are on the same page and have been able to achieve the learning goals of the previous workshop.\nNot applicable if this set of slides corresponds to the first session of a new module."
+  },
+  {
+    "objectID": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#before-we-start-survey-time",
+    "href": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#before-we-start-survey-time",
+    "title": "Preregistration part I: introduction and how to guide",
+    "section": "Before we start: Survey time!",
+    "text": "Before we start: Survey time!\n\nQuestion 1Question 2Question 3\n\n\nWhat is your level of familiarity with preregistration (e.g., basic concepts, terminology, or processes)?\n\nI have never heard of it before.\nI have heard of it but have never worked with it.\nI have basic understanding and experience with it.\nI am very familiar and have worked with it extensively.\n\n\n\nHow would you rate your confidence to carry out a preregistration for your study? (1 to 5 scale: 1 = Not confident at all, 2 = Slightly confident, 3 = Somewhat confident, 4 = Very confident, 5 = Completely confident)\n\nNot confident at all\nSlightly confident\nSomewhat confident\nVery confident\nCompletely confident\n\n\n\nWhat words come to mind when you think of preregistration?\n\n\n\n\nPresenter Notes: Script for the slide here.\nInstructor Notes: This survey serves to examine learners’ prior knowledge about the topic. For an interactive delivery, use free tools such as for example Particify to create interactive surveys with QR codes before you deliver this lesson. The pre-session survey should serve to examine learners’ prior knowledge about version control and related concepts. Note that this survey cannot be completed in an asynchronous setting because the survey results cannot be displayed."
+  },
+  {
+    "objectID": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#discussion-of-survey-results",
+    "href": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#discussion-of-survey-results",
+    "title": "Preregistration part I: introduction and how to guide",
+    "section": "Discussion of survey results",
+    "text": "Discussion of survey results\nWhat do we see in the results?\n\nPresenter Notes: Let us have a look at these results.\nInstructor Notes:\n\nAim: Briefly examine the answers given to each question interactively with the group. Use visuals from the survey to highlight specific answers.\n\nAccessibility Tip: Have people work in pairs if someone did not bring their phone/does not have a phone. This survey also cannot be completed in an asynchronous setting."
+  },
+  {
+    "objectID": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#learning-goals",
+    "href": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#learning-goals",
+    "title": "Preregistration part I: introduction and how to guide",
+    "section": "Learning goals",
+    "text": "Learning goals\nAim: Examine study preregistration as an open science practice, its links to addressing questionable research practices and what components make up a preregistration.  \nThere are two sections to this session:\n\nSection 1: Introduction to study preregistration\nSection 2: How to do a study preregistration\n\n\nPresenter Notes:\nAs a reminder we are building on from the previous session on credible research with a focus of how preregistration can contribute to more transparent, rigorous and credible research."
+  },
+  {
+    "objectID": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#section-1-learning-goals-and-overview",
+    "href": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#section-1-learning-goals-and-overview",
+    "title": "Preregistration part I: introduction and how to guide",
+    "section": "Section 1: Learning goals and overview",
+    "text": "Section 1: Learning goals and overview\nSection 1 is all about learning the key terms and definitions and to get you thinking about the what and the why of study preregistration.  \nActivity: Reflection question and quiz  \nAfter completing section 1 you should be able to:\n\nRecognize the context of why registration exists as an open science practice\n\n\nSpeaker Notes:\nAfter completing section 1 you should be able to:\n\nRecognize the context of why registration exists as an open science practice\n\nThe main activity is a self reflection exercise"
+  },
+  {
+    "objectID": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#section-2-learning-goals-and-overview",
+    "href": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#section-2-learning-goals-and-overview",
+    "title": "Preregistration part I: introduction and how to guide",
+    "section": "Section 2: Learning goals and overview",
+    "text": "Section 2: Learning goals and overview\nSection 2 is all about learning about the steps involved in a study preregistration  \nAfter completing section 2 you should be able to:\n\nIdentify the key components of a study preregistration\nDescribe the differences between study preregistration and registered reports\n\n\nSpeaker Notes:\nAfter completing section 2 you should be able to:\n\nIdentify the key components of a study registration\nDescribe the differences between study registration and registered reports"
+  },
+  {
+    "objectID": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#section-1-introduction-to-preregistration",
+    "href": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#section-1-introduction-to-preregistration",
+    "title": "Preregistration part I: introduction and how to guide",
+    "section": "Section 1: Introduction to preregistration",
+    "text": "Section 1: Introduction to preregistration\n\nSpeaker notes:\nLet’s start get started with section 1 where will look at the context of why study preregistrations exist."
+  },
+  {
+    "objectID": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#warm-up-question-to-get-us-started",
+    "href": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#warm-up-question-to-get-us-started",
+    "title": "Preregistration part I: introduction and how to guide",
+    "section": "Warm up question to get us started!",
+    "text": "Warm up question to get us started!\nIn your research project, when do you typically think about the type of analysis you use?\n\nA. As you collect your data\nB. After you have collected all your data\nC. As you plan your study\n\n\nReflect on the question on your own\nWe will share our answers in class\n\n\nSpeaker Notes:\nTo get us to think about our current ways of working, I would like us think about our current or past research project and reflect on this question: In your research project, when do you typically think about the type of analysis you use?\nA. As you collect your data B. After you have collected all your data C. As you plan your study\nWe will then share our some of our thoughts as a class.\nInstructor Notes:\nActivity delivery mode: Suitable for in person, online and hybrid teaching formats: Provide learners with a minute to think and then submit their answers anonymously on a pre-prepared Particify poll. Project the results of the question on the board/share screen (if online). Remark on the most popular answer and invite 1 or 2 learners to share their experiences related to the question if they feel comfortable sharing.\nPedagogical add on: This self reflection question invites learners to reflect on their own workflows. It also primes them for the practice of registration being about reframing or front loading research planning in advance of collecting data."
+  },
+  {
+    "objectID": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#a-researchers-freedom-to-decide",
+    "href": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#a-researchers-freedom-to-decide",
+    "title": "Preregistration part I: introduction and how to guide",
+    "section": "A researcher’s freedom to decide",
+    "text": "A researcher’s freedom to decide\n\n\n\n\n\n\n  \n  \n\n    \n  \n  \n  \n\n\n\nResearchers make lots of decisions throughout the life cycle of a project like:\n\nWhich hypotheses to test?\nHow big a sample size is needed?\nHow long should the data collection period be?\nWhich statistical test(s) is most appropriate?\n\nBecause of the great flexibility in how research can be conducted (known as researcher degrees of freedom), how and when we make these decisions matters for the credibility of science.\n\n\n\n\nSpeaker Notes:\nAs researchers we make lots of decisions throughout the life cycle of a research project: Which hypotheses to test? How big a sample size is needed? How long should the data collection period be? Which statistical test(s) is most appropriate?\nBecause of the great flexibility in how research can be conducted (known as researcher degrees of freedom), how and when we make these decisions matters for the credibility of science."
+  },
+  {
+    "objectID": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#researcher-degrees-of-freedom",
+    "href": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#researcher-degrees-of-freedom",
+    "title": "Preregistration part I: introduction and how to guide",
+    "section": "Researcher degrees of freedom",
+    "text": "Researcher degrees of freedom\n\nGenerally researchers accept a 5% false-positive rate (p ≤ .05) when testing a hypothesis (Simmons et al., 2011).\nWhen researchers make decisions on analyses after seeing the data, this increases the false positive rate.\nPossible researcher decisions that inflate false-positive rate:\n\nIncreasing our sample size N after failure\nRemoving outliers after seeing their effect\nPost-hoc categorizing or transforming predictors\nRemoving a treatment category\nAdding baseline measures as covariate\nControlling for covariates or interaction terms\n\n\n\nSpeaker Notes: Generally in quantitative research, we accept a 5% false-positive rate (p ≤ .05) when testing a hypothesis. In other words, 20 attempts to investigate a false hypothesis will result in one statistical result. In practical terms, the more statistical tests we do the more likely we are to falsely find a statistically significant result.\nThe following examples of researcher decisions which increase the rate of false positives: Increasing our sample size N after failure, removing outliers after seeing their effect, Post-hoc categorizing or transforming predictors, removing a treatment category, adding baseline measures as covariate, controlling for covariates or interaction terms\nInstructor Notes:\nIt can be helpful to provide a worked example highlighting how researcher degrees of freedom inflate false positive rate.\nThis example has been adapted from Forstmeier et al. (2017):\nSay you are trying to test whether female bird species X prefer males with larger feathers. You are unsure of the effect size or how big a sample size to collect, so you begin with collecting data on 10 females. With the sample size of 10 you run a simple regression to test whether feather length predicts female response Y. The regression reveals a trend showing females have a slight preference for larger feathers, but this result is not statistically significant. You are drawn to the result and think that a significant result can be reached by increasing the statistical power. You decide to collect more data on 10 more females, as a way to improve the statistical power, and rerun your regression with the 20 females.\nIn pursuit of the significant result, you have inadvertently increased your false positive rate from 5% to ~7.7% (based on Simmons et al. (2011) false positive simulation study). This occurred because the two datasets were combined in the analysis and therefore are not independent resulting in an increased chance of reaching a significant result. The risk of reaching a false positive finding increases the more times you cycle through data collection and significance testing then collecting more data and so on. This is why a data collection stopping rule decided in advance during the study design stage!"
+  },
+  {
+    "objectID": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#questionable-research-practices",
+    "href": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#questionable-research-practices",
+    "title": "Preregistration part I: introduction and how to guide",
+    "section": "Questionable research practices",
+    "text": "Questionable research practices\n\nQuestionable research practices (QRPs) are a set of intentional or unintentional behaviors where researchers distort study findings. Examples include p-hacking and HARKing (Parsons et al., 2022)\n\n\n\n\n\n\n\nDefinitions\n\n\n\nHARKing: Hypothesizing after the results are known (HARKing) is a QRP where a researcher changes their hypothesis based on or informed by the results, but present their hypothesis as if it were a priori (Kerr, 1998).\np-Hacking: A QRP which describes the many ways researchers can artificially increase the likelihood of obtaining a statistically significant result (Pennington, 2023).\n\n\n\n\n\nPresenter notes:\nQuestionable research practices often shortened to QRPs are a set of intentional or unintentional behaviors where researchers distort study findings. Examples include p-hacking and HARKing\n\nHARKing: Hypothesizing after the results are known (HARKing) is a QRP where a researcher changes their hypothesis based on or informed by the results, but present their hypothesis as if it were a priori.\np-Hacking: A QRP which describes the many ways researchers can artificially increase the likelihood of obtaining a statistically significant result"
+  },
+  {
+    "objectID": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#researcher-biases",
+    "href": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#researcher-biases",
+    "title": "Preregistration part I: introduction and how to guide",
+    "section": "Researcher biases",
+    "text": "Researcher biases\n\nThere are wide range of cognitive biases (e.g. hindsight bias, confirmatory bias, bias blind spot) that lead to systematic differences in how we perceive information and make decisions.\nIt highlights that we are all human and it is important to be aware of how cognitive biases influence how we do our research!\n\n\n\n\n\n\n\nDefinitions\n\n\n\nHindsight bias: The tendency to frame previous decisions or events as more predictable after the outcome is known (“I knew it all along”) (Hardwicke & Wagenmakers, 2023).\nConfirmatory bias: The tendency to seek out, interpret, favor and recall information in a way that supports one’s prior values, beliefs, expectations, or hypothesis (Parsons et al., 2022).\nBias blind spot: The lack of awareness of how one’s decisions are shaped by bias (Hardwicke & Wagenmakers, 2023).\n\n\n\n\n\nPresenter notes:\nBiases are another big influence on how we perceive information and decision-making during the research process!\nHere we outline 3 main ones that are relevant to the topic of study registrations.\n\nHindsight bias: The tendency to frame previous decisions or events as more predictable after the outcome is known (“I knew it all along”)\nConfirmatory bias: The tendency to seek out, interpret, favor and recall information in a way that supports one’s prior values, beliefs, expectations, or hypothesis\nBias blind spot: The lack of awareness of how one’s decisions are shaped by bias\n\nInstructor notes:\nRemind learners know that biases are a part of being human and awareness is key!"
+  },
+  {
+    "objectID": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#questioning-how-we-do-research",
+    "href": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#questioning-how-we-do-research",
+    "title": "Preregistration part I: introduction and how to guide",
+    "section": "Questioning how we do research",
+    "text": "Questioning how we do research\n\nFigure adapted from Ihle (2024); Center for Open Science (2026) Center for Open Science. 2026. Fundamentals of Open Scholarship.\nPresenter notes:\nA core role of a scientist is to discover truths about how the world works. We can generate hypotheses, collect data, then examine the data and interpret findings in relation to our hypotheses to hopefully build more theories about how the world works.\nResearch is built on prior findings. The publication of false positive findings due to questionable research practices has implications within and beyond academic research. It can lead to incorrect conclusions potentially resulting in wasted resources for researchers inspired to build upon the (incorrect) findings. This can also result in ineffective policy recommendations or even harmful medical interventions"
+  },
+  {
+    "objectID": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#preregistration-as-part-of-the-credibility-revolution",
+    "href": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#preregistration-as-part-of-the-credibility-revolution",
+    "title": "Preregistration part I: introduction and how to guide",
+    "section": "Preregistration as part of the credibility revolution",
+    "text": "Preregistration as part of the credibility revolution\n\nA strategy to address the “crisis” is the practice of preregistration. Preregistrations aim to: reduce risk of false positive findings by safe guarding researchers from questionable research practices and biases by making decision-making processes more explicit.\nIt involves uploading a time-stamped, publicly-available record of a research study plan onto a register, which is given a unique and permanent study identifier (Nosek et al., 2018; Pennington, n.d.).\n\n\n\n\n\n\n\nTerminology\n\n\nThe term study registration is used here instead of “preregistration” which can be ambiguous as it can refer to different practices occurring at various stages of the research life cycle (Mayo-Wilson et al., 2025)"
+  },
+  {
+    "objectID": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#history-of-preregistrations",
+    "href": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#history-of-preregistrations",
+    "title": "Preregistration part I: introduction and how to guide",
+    "section": "History of preregistrations",
+    "text": "History of preregistrations\n\nThe concept of preregistration is not new! The scientist and philosopher Charles Sanders Peirce in ~1880s created a set of rules to test “the truth”, with one being that hypotheses should be stated before data collection (Peirce, 1883).\nOne of the earliest formal implementations of registrations comes from medical clinical trials. More recently, researchers and journals in the field of psychology have rapidly adopted this practice\n\n\n\n\n\n\n\nDid you know?\n\n\nThe percentage of medical study findings reporting a significant benefit for an intervention dropped by ~50% after the year 2000 when the registry for clinical trials - clinicaltrials.gov was launched (Kaplan & Irvin, 2015)!\n\n\n\n\nSpeaker Notes:\nStudy registration might seem like a hot topic nowadays but the concept is not new!\n\nThe scientist and philosopher Charles Sanders Peirce around 1880s created a set of rules to test “the truth”, with one being that hypotheses should be stated before data collection.\nOne of the earliest formal implementations of registrations comes from medical clinical trials.\nMore recently, researchers and journals in the field of psychology have rapidly adopted this practice"
+  },
+  {
+    "objectID": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#preregistrations-and-research-approaches",
+    "href": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#preregistrations-and-research-approaches",
+    "title": "Preregistration part I: introduction and how to guide",
+    "section": "Preregistrations and research approaches",
+    "text": "Preregistrations and research approaches\n\nThere is greater awareness and uptake of preregistrations in the social sciences and quantitative research approaches (Pennington et al., 2026).\nPreregistration is relevant to many other methods including:\n\nQualitative for example studies based on interviews, focus groups, ethnographic accounts\nReview-based for example systematic and narrative reviews\nObservational for example case studies, natural experiments, longitudinal studies\n\n\n\n\n\n\n\n\nNote\n\n\nThis session focuses more on quantitative, for guidance on preregistration on qualitative research see Haven et al. (2020).\n\n\n\n\nSpeaker Notes:\nThere is greater awareness and uptake of preregistrations in the social sciences and quantitative research approaches.\nPreregistration is relevant to many other methods including:\n\nQualitative for example studies based on interviews, focus groups, ethnographic accounts\nReview-based for example systematic and narrative reviews\nObservational for example case studies, natural experiments, longitudinal studies"
+  },
+  {
+    "objectID": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#summary-of-section-1",
+    "href": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#summary-of-section-1",
+    "title": "Preregistration part I: introduction and how to guide",
+    "section": "Summary of section 1",
+    "text": "Summary of section 1\n\n\n\n\n\n\n  \n  \n\n    \n  \n  \n  \n\n\n\nThere is great flexibility in decisions researchers make during the life-cycle of a project\nQuestionable research practices (QRPs) and biases may not be intentional yet they influence the rate of false-positive findings\nFalse-positive findings hinder scientific progress from wasting resources to potentially harmful policy recommendations\nPreregistration is a practice that aims to mitigate QRPs by transparently documenting a research plan\n\n\n\n\nSpeaker Notes:"
+  },
+  {
+    "objectID": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#quiz",
+    "href": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#quiz",
+    "title": "Preregistration part I: introduction and how to guide",
+    "section": "Quiz",
+    "text": "Quiz"
+  },
+  {
+    "objectID": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#section-2-how-to-do-a-study-preregistration",
+    "href": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#section-2-how-to-do-a-study-preregistration",
+    "title": "Preregistration part I: introduction and how to guide",
+    "section": "Section 2: How to do a study preregistration",
+    "text": "Section 2: How to do a study preregistration\n\nSpeaker Notes:\nIn section 1 we covered the context and rationale of study registrations, now in section 2 we will learn what the practical steps involved are what information is needed to complete a study registration."
+  },
+  {
+    "objectID": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#study-preregistration-steps",
+    "href": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#study-preregistration-steps",
+    "title": "Preregistration part I: introduction and how to guide",
+    "section": "Study preregistration steps",
+    "text": "Study preregistration steps\nThere are a number of essential and a subset of recommended elements to include in a preregistration (Stefan et al., 2023):\n\nHypotheses\nDesign\nPlanned sample\nExclusion criteria\nAnalysis plan\n\n\n\n\n\n\n\nTip\n\n\nThink about the steps of doing a study registration like a recipe for a cake! All the ingredients and methods should be clearly written so another person can follow. If steps are unclear or missing the resulting cake will look and taste different.\n\n\n\n\nSpeaker Notes:\nThere are five essential elements that go into a study registration (hypotheses, design, planned sample, exclusion criteria and analysis plan). These mirror some of the stages in the research life cycle we have seen earlier. There are also additional recommendations that can be added to registrations.\nWe will go through each element in turn.\nIt can be helpful to think about the steps involved in doing a study registrations like a a recipe for a cake! All the ingredients and methods should be clearly written so another person can follow. If steps are unclear or missing the resulting cake will look and taste different.\nInstructor Notes:\nSharing analogies like study registrations as following a cake recipe can be helpful for learners to relate to seemingly abstract concepts in a more familiar way.\nIt is advisable to share with learners, the steps outlined over the next couple slides are more focused for hypothesis-testing research. Study registrations for hypothesis-generating or exploratory research, exist (e.g. see also Dirnagl (2020))\nDirnagl, U. (2020) Preregistration of exploratory research: Learning from the golden age of discovery. PLoS Biol 18(3): e3000690. https://doi.org/10.1371/journal.pbio.3000690"
+  },
+  {
+    "objectID": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#part-1-hypotheses",
+    "href": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#part-1-hypotheses",
+    "title": "Preregistration part I: introduction and how to guide",
+    "section": "Part 1: Hypotheses",
+    "text": "Part 1: Hypotheses\nEssential:\n\nState your research questions clearly\nDescribe the (numbered) hypotheses in the context of your variables\nFor interaction effects, describe the expected shape of the interactions.\nIf you are manipulating a variable, make predictions for successful check variables or explain why no manipulation check is included.\n\nRecommendations:\n\nAdding a table/figure to describe complex interaction\nFor studies testing hypotheses, link stated hypotheses to theoretical frameworks\n\n\nSpeaker Notes:\nEssential things to include when stating hypotheses: a clearly stated research question from which the hypotheses are linked and described in detail.\nFor interaction effects, describe the expected shape of the interactions. If you are manipulating a variable, make predictions for successful check variables or explain why no manipulation check is included."
+  },
+  {
+    "objectID": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#hypothesis-generating-vs-testing",
+    "href": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#hypothesis-generating-vs-testing",
+    "title": "Preregistration part I: introduction and how to guide",
+    "section": "Hypothesis generating vs testing",
+    "text": "Hypothesis generating vs testing\n\nHypothesis generating vs testing are two modes of research inquiry that influence study designs and underpin the practice of study registrations\nHypothesis generating:\n\nexploratory, discovery-focused research (asks questions like: what is happening? Why is it happening, How is it happening?)\n\nHypothesis testing:\n\nconfirmatory, justification-focused research (asks questions like: what does X do to Y?)\n\n\n\n\n\n\n\n\nNote\n\n\nThe distinctions between hypothesis generating vs testing research are often not clearly differentiated in practice, which leads to questionable research practices and reduced credibility of research (Nosek et al., 2018).\n\n\n\n\nSpeaker notes: Hypothesis generating vs testing are two modes of research inquiry that influence study designs and underpin the practice of study registrations\n\nHypothesis generating:\n\nalso referred to as exploratory or discovery-focused research (asks questions like: what is happening? Why is it happening, How is it happening?)\n\nHypothesis testing:\n\nalso known as confirmatory or justification-focused research (asks questions like: what does X do to Y?)"
+  },
+  {
+    "objectID": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#part-2-design",
+    "href": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#part-2-design",
+    "title": "Preregistration part I: introduction and how to guide",
+    "section": "Part 2: Design",
+    "text": "Part 2: Design\nEssential:\n\nList of variables based on your hypotheses:\nIndependent variables (including levels, within or between participants, relationship between them (e.g. nested))\ndependent variables or variables in a correlational design\nthird variables (e.g. covariates, moderators, control variables)\n\n\nSpeaker Notes:\nAn essential element to document for study designs: Is clearly listing variables based on your hypotheses, which include:\n- Independent variables (including levels, within or between participants, relationship between them (e.g. nested))\n- dependent variables or variables in a correlational design\n- third variables (e.g. covariates, moderators, control variables)"
+  },
+  {
+    "objectID": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#part-3-planned-sample",
+    "href": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#part-3-planned-sample",
+    "title": "Preregistration part I: introduction and how to guide",
+    "section": "Part 3: Planned sample",
+    "text": "Part 3: Planned sample\nEssential:\n\nIf applicable, state any pre-selection rules (e.g. age limits)\nIndicate where, from whom and how the data will be collected\nJustify planned sample size (e.g. power analysis)\nDescribe data collection termination rule\n\n\nSpeaker Notes:\nWhen documenting planned sampling protocols any pre-selection rules (e.g. age limits) should be stated, if applicable. Information (where?, how? and who?) about data collection methods.\nThe planned sample size needs to be justified and the data collection termination rule described."
+  },
+  {
+    "objectID": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#part-4-exclusion-criteria",
+    "href": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#part-4-exclusion-criteria",
+    "title": "Preregistration part I: introduction and how to guide",
+    "section": "Part 4: Exclusion criteria",
+    "text": "Part 4: Exclusion criteria\nEssential:\n\nDescribe anticipated specific data exclusion criteria such as:\nmissing, erroneous, or overly consistent responses\nfailing check-tests or suspicion probes\ndemographic exclusions\ndata-based outlier criteria (e.g expected variable ranges)\nmethod-based outlier criteria (e.g. too short or long response times)\n\nRecommendations:\n\nSet fail-safe levels of exclusion at which the whole study needs to be stopped, altered, and restarted.\n\n\nSpeaker Notes:\nWhen it comes to exclusion criteria, the following should be described: how will you deal with missing, erroneous, or overly consistent responses?\nMore pertinent for human-centered data collection, is how failing check-tests or suspicion probes and how demographic exclusions will be dealt with.\nOutlier criteria related to data (e.g. state reasonable range of a variable like an age of 140 would be excluded) and methods (e.g.too short or long response times)\nA recommendation is to set fail-safe levels of exclusion at which the whole study needs to be stopped, altered, and restarted."
+  },
+  {
+    "objectID": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#part-5-analysis-plan",
+    "href": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#part-5-analysis-plan",
+    "title": "Preregistration part I: introduction and how to guide",
+    "section": "Part 5: Analysis plan",
+    "text": "Part 5: Analysis plan\nEssential:\n\nDescribe the analyses that will test each main prediction from the hypotheses section. For each one, include:\nrelevant variables and how they are calculated\nstatistical technique\neach variable’s role in the technique (e.g., independent variable, dependent variable and covariates)\nrationale for each covariate used, if any\nif using techniques other than null hypothesis testing (e.g. Bayesian statistics), describe your criteria calculation of prior values or distributions\n\n\nSpeaker Notes:\nIn an analysis plan, it is essential to include descriptions of the analyses that will be done and how they relate to the predictions outlined in the hypothesis section. The statistical techniques need to be described and how each variable is calculated and how each variable (independent, dependent and covariate) relates to the statistical approach outlined. If covariate are included, their rational should be stated.\nIn the case where Bayesian statistics are used, calculation of prior values or distributions should be outlined.\nInstructor Notes:\nInstructors can pause at the end of this slide and remind students to recall the reflection question at the beginning - when do you think about what data analysis you will do? By bridging the prior activity with this analysis plan checklist for a study registration it can help learners reflect and identify their own knowledge gaps.\nInstructors can ask learners to do a show of hands to the question of would you change your answer going forward? (i.e. if their answers have changed based on learning about analysis plans?)."
+  },
+  {
+    "objectID": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#part-5-analysis-plan-continued",
+    "href": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#part-5-analysis-plan-continued",
+    "title": "Preregistration part I: introduction and how to guide",
+    "section": "Part 5: Analysis plan continued",
+    "text": "Part 5: Analysis plan continued\nRecommendations:\n\nSpecify contingencies and assumptions (e.g. method of correcting for multiple testing, missing data handling, data transformations, assumptions and assumption checks for analyses and alternative plans for data analysis if assumptions are not met).\n\n\nSpeaker Notes:\nIf possible it is recommended that you specify contingencies and assumptions such as missing data and data transformations (e.g. Shapiro-Wilk’s test for normal/Gaussian distribution)"
+  },
+  {
+    "objectID": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#additional-considerations",
+    "href": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#additional-considerations",
+    "title": "Preregistration part I: introduction and how to guide",
+    "section": "Additional considerations",
+    "text": "Additional considerations\nAdditional things to keep in mind as you plan your study.\nDetermine if you need to:\n\nplan for multi-stage contingent experiments\nanonymize your registration (e.g. place under embargo)\napply for ethical approval\n\n\nSpeaker Notes:\nOther things that are important to consider whilst putting together a study registration is whether your study requires anonymization (e.g. place under embargo) or if ethical approval is needed."
+  },
+  {
+    "objectID": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#preregistration-templates",
+    "href": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#preregistration-templates",
+    "title": "Preregistration part I: introduction and how to guide",
+    "section": "Preregistration templates",
+    "text": "Preregistration templates\n\nAdapted from Pennington (n.d.); Stewart et al. (n.d.) \n\n\n\nTemplate\n\nAsPredicted\nOpen Science Framework (OSF)\nPROSPERO\nPreregistration in social psychology\nBio-protocol\npreregRS\n\n\n\nDescription\n\nStandardized template\nMultiple templates for many study types\nStudy protocols for systematic reviews\nGuidelines\nOnline peer-reviewed protocol journal\nGuidelines\n\n\n\nDiscipline/study type\n\nQuantitative/experimental studies\nWide-ranging\nHealth related\nQuantitative/experimental social psychology studies\nBiological sciences\nResearch syntheses\n\n\n\n\nSpeaker Notes:\nNow that you have an overview of what things are needed in a study preregistration, we can look at this table which displays a non exhaustive list of templates.\nThe template you need will depend on the type of research study, institutional policies or any community standards."
+  },
+  {
+    "objectID": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#registered-reports",
+    "href": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#registered-reports",
+    "title": "Preregistration part I: introduction and how to guide",
+    "section": "Registered reports",
+    "text": "Registered reports\n\nAn extension of preregistration where a study undergoes two stages of peer review (Chambers, 2013):\n\n\n\nStage 1\n\nAuthors submit a manuscript detailing the study background, design, data collection and analysis plan.\nFollowing peer review, a manuscript is either rejected or “in-principle accepted”\nAuthors then conduct the study, analyse and write up their findings according to their plan.\n\n\nStage 2\n\nAuthors are assessed on whether they have adequately followed their study plan and reported deviations where appropriate.\nThe manuscript will then be published independent from the statistical significance (or lack of) of the findings.\n\n\n\nSpeaker Notes: So far we have focused on preregistration, but there is another related Open Science practice known as a registered report. Registered reports are a publishing format where a study undergoes two stages of peer review: stage 1: introduction and methods in advance of data collection/analysis and stage 2: which includes the full study findings including results/discussion.\nAt stage 1, authors submit a manuscript detailing the study background, research design, data collection strategy, analysis plan. Following peer review a manuscript will either be rejected and or accepted - where a manuscript will have “in-principle acceptance” status. Authors then proceed to conduct the study, analyse and write up their findings according to their study plan.\nDuring stage 2, authors are assessed on whether they have adequately followed their study plan and reported deviations where appropriate. The manuscript will then be published independent from the statistical significance (or lack of) of the findings."
+  },
+  {
+    "objectID": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#registered-reports-1",
+    "href": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#registered-reports-1",
+    "title": "Preregistration part I: introduction and how to guide",
+    "section": "Registered reports",
+    "text": "Registered reports\nThe benefits of registered reports:\n\nallows for potential errors to be detected early before data collection\nmitigates against publication bias\n\n\n\n\n\n\n\nNote\n\n\nRegistered reports have been described in the literature as “Two-stage review with in-principle acceptance” (Mayo-Wilson et al., 2025).\n\n\n\n\nSpeaker Notes: This process allows for potential errors to be detected early before data collection and mitigates against publication bias."
+  },
+  {
+    "objectID": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#post-preregistration",
+    "href": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#post-preregistration",
+    "title": "Preregistration part I: introduction and how to guide",
+    "section": "Post preregistration",
+    "text": "Post preregistration\n\nWhen it comes to write up your research findings for publication:\n\n\n Study preregistration statement from Wise et al. (2019) \n\n\n\n\n  \n  \n\n    \n  \n  \n  \n\n\n\ncheck which journals accept study registrations (see “guide for authors” on journal sites)\ninclude a statement to say which aspect of the work was registered\nstate if any additional (e.g. exploratory) analyses not already reported were conducted\nprovide a link to the registry used (e.g. OSF)\n\n\n\n\nSpeaker Notes:\nIf you are not going down the registered report publishing pathway, when it comes to publishing the researching findings after submitting a study registration, first check the journal you are submitting to, accepts study registrations. Acceptance of study registrations is increasing!\nRemember to add a statement on your manuscript about which elements of your study has been registered. Note, you may have to check a box on the journal submission page declaring you have registered your study.\nSee the example study registration statement here."
+  },
+  {
+    "objectID": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#quiz-time",
+    "href": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#quiz-time",
+    "title": "Preregistration part I: introduction and how to guide",
+    "section": "Quiz time!",
+    "text": "Quiz time!\nTime to test your knowledge on preregistration"
+  },
+  {
+    "objectID": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#question-1-1",
+    "href": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#question-1-1",
+    "title": "Preregistration part I: introduction and how to guide",
+    "section": "Question 1",
+    "text": "Question 1\nTrue or false? When describing your design plan you only need to describe your independent and dependent variables.\n\nTrue\nFalse\n\n\nSpeaker Notes:\nQuestion number 1: True or false? When describing your design plan you only need to describe your independent and dependent variables"
+  },
+  {
+    "objectID": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#question-1-answer",
+    "href": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#question-1-answer",
+    "title": "Preregistration part I: introduction and how to guide",
+    "section": "Question 1 answer",
+    "text": "Question 1 answer\nTrue or false? When describing your design plan you only need to describe your independent and dependent variables.\n\nTrue\nFalse\n\n\n\n\n\n\n\nNote\n\n\nIf your study has any covariates, these should be listed too!\n\n\n\n\nSpeaker Notes:\nThe answer is false, as covariates should be listed too."
+  },
+  {
+    "objectID": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#question-2-1",
+    "href": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#question-2-1",
+    "title": "Preregistration part I: introduction and how to guide",
+    "section": "Question 2",
+    "text": "Question 2\nTrue or false? Study registration involves stating how you will handle missing data\n\nTrue\nFalse\n\n\nSpeaker Notes:\nQuestion number 2: True or false? Study registration involves stating how you will handle missing data"
+  },
+  {
+    "objectID": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#question-2-answer",
+    "href": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#question-2-answer",
+    "title": "Preregistration part I: introduction and how to guide",
+    "section": "Question 2 answer",
+    "text": "Question 2 answer\nTrue or false? Study registration involves stating how you will handle missing data\n\nTrue\nFalse\n\n\nSpeaker Notes:\nThe answer is true."
+  },
+  {
+    "objectID": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#question-3-1",
+    "href": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#question-3-1",
+    "title": "Preregistration part I: introduction and how to guide",
+    "section": "Question 3",
+    "text": "Question 3\nWhich repository has a more generalist study registration template?\n\nA. PROSPERO\nB. OSF\nC. Bio-protocol\n\n\nSpeaker Notes:\nQuestion 3:\nWhich repository has a more generalist Study registration template?\nA. PROSPERO B. Open Science Framework (OSF) C. Bio-protocol"
+  },
+  {
+    "objectID": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#question-3-answer",
+    "href": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#question-3-answer",
+    "title": "Preregistration part I: introduction and how to guide",
+    "section": "Question 3 answer",
+    "text": "Question 3 answer\nWhich repository has a more generalist Study registration template?\n\nA. PROSPERO\nB. Open Science Framework (OSF)\nC. Bio-protocol\n\n\n\n\n\n\n\nNote\n\n\nOSF contains multiple templates for different study types including for qualitative, quantitative and systematic review studies, which can be adapted. See OSF help page here.\n\n\n\n\nSpeaker Notes:\nThe answer is OSF, which contains multiple templates for different study types including for qualitative, quantitative and systematic review studies, which can be adapted.\nIf you follow the hyper link it will take you to the OSF help page which breaks down the different templates with example use cases."
+  },
+  {
+    "objectID": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#question-4",
+    "href": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#question-4",
+    "title": "Preregistration part I: introduction and how to guide",
+    "section": "Question 4",
+    "text": "Question 4\nRegistered reports have two peer review stages that occur:\n\nA. After developing an idea and after writing up study findings\nB. After study plan and after collecting and analyzing data\nC. After study plan and after writing up study findings\n\n\nSpeaker Notes:\nThe final question: Registered reports have two peer review stages that occur:\nA. After developing an idea and after writing up study findings B. After study plan and after collecting and analyzing data C. After study plan and after writing up study findings"
+  },
+  {
+    "objectID": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#question-4-answer",
+    "href": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#question-4-answer",
+    "title": "Preregistration part I: introduction and how to guide",
+    "section": "Question 4 answer",
+    "text": "Question 4 answer\nRegistered reports have two peer review stages that occur:\n\nA. After developing an idea and after writing up study findings\nB. After study plan and after collecting and analyzing data\nC. After study plan and after writing up study findings\n\n\nSpeaker Notes:\nThe answer is C to when peer review occurs in registered reports (after study plan and after writing up study findings)"
+  },
+  {
+    "objectID": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#final-summary-and-take-home",
+    "href": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#final-summary-and-take-home",
+    "title": "Preregistration part I: introduction and how to guide",
+    "section": "Final summary and take home",
+    "text": "Final summary and take home\nThere is no single “right” way to design or analyze/interpret a research study. It is important to be able to recognize your research approach and the steps involved from having an idea to sharing your research findings.\n\n\n\n\n\n\nTip with Title\n\n\nEDIT\n\n\n\n\nPresenter Notes: Script for the slide here.\nInstructor Notes:\n\nAim: Provide overview of the topics covered today and remind learners of the bigger picture."
+  },
+  {
+    "objectID": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#learning-objectives-check-in",
+    "href": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#learning-objectives-check-in",
+    "title": "Preregistration part I: introduction and how to guide",
+    "section": "Learning objectives: Check-In",
+    "text": "Learning objectives: Check-In\nWhere are we at?\n\nRecognize the context of why registration exists as an open science practice\nIdentify the key components of a study preregistration\nDescribe the differences between study preregistration and registered reports\n\n\nPresenter Notes: Let us pause for a quick check-in. Take a moment to look back at the learning objectives and reflect on how comfortable you feel with each one.\nIf you notice any gaps, this is the right moment to bring them up. Feel free to ask questions or start a discussion so we can address them before moving on.\nInstructor Notes: Use this slide to encourage self-reflection rather than evaluation. Emphasize that learners are not expected to feel equally confident about all objectives at this stage. Keep the discussion supportive and brief, focusing on clarifying concepts rather than introducing new material."
+  },
+  {
+    "objectID": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#assignment-edit",
+    "href": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#assignment-edit",
+    "title": "Preregistration part I: introduction and how to guide",
+    "section": "Assignment EDIT",
+    "text": "Assignment EDIT\n\nAim: Explain the homework assignment and the rationale behind the homework.\nExamine whether/how it will be assessed\nMention scoring rubrics, if applicable\nDesign a peer-review system for assignments to place learners in role of reviewer and author\n\n\nPresenter Notes: Script for the presentation here.\nInstructor Notes:\n\nAim: Explain the homework assignment and the rationale behind the homework.\nExamine whether/how it will be assessed\nMention scoring rubrics, if applicable\nDesign a peer-review system for assignments to place learners in role of reviewer and author"
+  },
+  {
+    "objectID": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#to-conclude-survey-time",
+    "href": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#to-conclude-survey-time",
+    "title": "Preregistration part I: introduction and how to guide",
+    "section": "To conclude: Survey time!",
+    "text": "To conclude: Survey time!\n\nQuestion 1Question 2Question 3\n\n\nWhat is your level of familiarity with preregistration (e.g., basic concepts, terminology, or processes)?\n\nI have never heard of it before.\nI have heard of it but have never worked with it.\nI have basic understanding and experience with it.\nI am very familiar and have worked with it extensively.\n\n\n\nHow would you rate your confidence to carry out a preregistration for your study? (1 to 5 scale: 1 = Not confident at all, 2 = Slightly confident, 3 = Somewhat confident, 4 = Very confident, 5 = Completely confident)\n\nNot confident at all\nSlightly confident\nSomewhat confident\nVery confident\nCompletely confident\n\n\n\nWhat words come to mind when you think of preregistration?\n\n\n\n\nPresenter Notes: Script for the slide here.\nInstructor Notes:\n\nAim: This post-session survey serves to examine learners’ current knowledge about the sumodule’s topic.\nUse free survey software such as particify or formR to establish the following questions (shown on separate slides)\nUse identical questions as in the pre-session survey to be able to directly compare"
+  },
+  {
+    "objectID": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#discussion-of-survey-results-1",
+    "href": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#discussion-of-survey-results-1",
+    "title": "Preregistration part I: introduction and how to guide",
+    "section": "Discussion of survey results",
+    "text": "Discussion of survey results\n\n\nWhat do we see in the results?\n\n\nPresenter Notes: Script for the slide here.\nInstructer Notes:\n\nAim: Briefly examine the answers given to each question interactively with the group.\nCompare and highlight specific differences in answers between pre- and post-survey answers"
+  },
+  {
+    "objectID": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#references",
+    "href": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#references",
+    "title": "Preregistration part I: introduction and how to guide",
+    "section": "References",
+    "text": "References\n\n\nCenter for Open Science. (2026). Fundamentals of open scholarship.\n\n\nChambers, C. D. (2013). Registered reports: A new publishing initiative at cortex. Cortex, 49(3), 609–610. https://doi.org/10.1016/j.cortex.2012.12.016\n\n\nHardwicke, T. E., & Wagenmakers, E.-J. (2023). Reducing bias, increasing transparency and calibrating confidence with preregistration. Nature Human Behaviour, 7(1), 15–26. https://doi.org/10.1038/s41562-022-01497-2\n\n\nHaven, T. L., Errington, T. M., Gleditsch, K. S., Van Grootel, L., Jacobs, A. M., Kern, F. G., Piñeiro, R., Rosenblatt, F., & Mokkink, L. B. (2020). Preregistering qualitative research: A delphi study. International Journal of Qualitative Methods, 19, 1609406920976417. https://doi.org/10.1177/1609406920976417\n\n\nIhle, M. (2024). How to make your science credible? https://osf.io/rhtgn/files/u3znx\n\n\nKaplan, R. M., & Irvin, V. L. (2015). Likelihood of null effects of large NHLBI clinical trials has increased over time. PLOS ONE, 10(8), e0132382. https://doi.org/10.1371/journal.pone.0132382\n\n\nKerr, N. L. (1998). HARKing: Hypothesizing after the results are known. Personality and Social Psychology Review, 2(3), 196–217. https://doi.org/10.1207/s15327957pspr0203_4\n\n\nMayo-Wilson, E., Grant, S., Corker, K. S., & Moher, D. (2025). Consistent and precise description of research outputs could improve implementation of open science. Advances in Methods and Practices in Psychological Science, 8(4), 25152459251375445. https://doi.org/10.1177/25152459251375445\n\n\nNosek, B. A., Ebersole, C. R., DeHaven, A. C., & Mellor, D. T. (2018). The preregistration revolution. Proceedings of the National Academy of Sciences, 115(11), 2600–2606. https://doi.org/10.1073/pnas.1708274114\n\n\nParsons, S., Azevedo, F., Elsherif, M. M., Guay, S., Shahim, O. N., Govaart, G. H., Norris, E., O’Mahony, A., Parker, A. J., Todorovic, A., Pennington, C. R., Garcia-Pelegrin, E., Lazić, A., Robertson, O., Middleton, S. L., Valentini, B., McCuaig, J., Baker, B. J., Collins, E., … Aczel, B. (2022). A community-sourced glossary of open scholarship terms. Nature Human Behaviour, 6(3), 312–318. https://doi.org/10.1038/s41562-021-01269-4\n\n\nPeirce, C. S. (1883). A theory of probable inference (p. 126181). Little & Brown.\n\n\nPennington, C. R. (n.d.). Study preregistration: A how-to guide. https://doi.org/10.31234/osf.io/6g5zv\n\n\nPennington, C. R. (2023). A student’s guide to open science: using the replication crisis to reform psychology. Open University Press.\n\n\nPennington, C. R., Norris, E., Skubera, M., Ba, Y., Moffat, R., Amaral, O. B., Adamkovič, M., Adıgüzel, A., Almeida, R. A., Baldwin, J. R., Ballou, N., Behrens, L. M. P., Bertram, M. G., Bjerke, I. E., Blackwell, S. E., Bochynska, A., De Boer, M. R., Buljan, I., Canales-Aguirre, C. B., … Clark, K. (2026). Awareness and use of open research practices: An international survey of researchers across disciplines. Royal Society Open Science, 13(8), rsos260462. https://doi.org/10.1098/rsos.260462\n\n\nSimmons, J. P., Nelson, L. D., & Simonsohn, U. (2011). False-positive psychology: Undisclosed flexibility in data collection and analysis allows presenting anything as significant. Psychological Science, 22(11), 1359–1366. https://doi.org/10.1177/0956797611417632\n\n\nStefan, A. M., Schönbrodt, F., & Schiestel, L. (2023). Preregistration, open science workshop. https://osf.io/5krf3/files/jpbgy\n\n\nStewart, S., Rinke, E. M., McGarrigle, R., Lynott, D., Lunny, C., Lautarescu, A., Galizzi, M. M., Farran, E. K., & Crook, Z. (n.d.). Pre-registration and registered reports: A primer from UKRN. https://doi.org/10.31219/osf.io/8v2n7\n\n\nWise, T., Michely, J., Dayan, P., & Dolan, R. J. (2019). A computational account of threat-related attentional bias. PLOS Computational Biology, 15(10), e1007341. https://doi.org/10.1371/journal.pcbi.1007341\n\n\n\nPresenter Notes: Script for the slide here.\nInstructor Notes: Highlight particularly relevant reading for your learners in bold."
+  },
+  {
+    "objectID": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#additional-resources",
+    "href": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#additional-resources",
+    "title": "Preregistration part I: introduction and how to guide",
+    "section": "Additional resources",
+    "text": "Additional resources\nThe Open Science Framework have created a detailed practical guide on how to prepare a preregistration from creating, managing, submitting and updating a preregistration."
+  },
+  {
+    "objectID": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#contribution-statement",
+    "href": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#contribution-statement",
+    "title": "Preregistration part I: introduction and how to guide",
+    "section": "Contribution statement",
+    "text": "Contribution statement\nCreator: Middleton, Lil Sara ( 0000-0001-5307-8029)\nReviewer: Ihle, Malika ( 0000-0002-3242-5981)"
+  },
+  {
+    "objectID": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#licence-and-citation-statement",
+    "href": "open-research-principles/preregistration-part-I/preregistration-part-I-slides.html#licence-and-citation-statement",
+    "title": "Preregistration part I: introduction and how to guide",
+    "section": "Licence and citation statement",
+    "text": "Licence and citation statement\n\n\n\n\n\nThis current work by Sara Lil Middleton and Malika Ihle is licensed under a CC-BY-SA 4.0 Creative Commons Attribution 4.0 International SA License. Code snippets are dedicated to the public domain and are licensed under a Creative Commons Universal License (CC0 1.0).\nPlease cite these materials as: Sara Lil Middleton & Malika Ihle (2026). Preregistration part I: introduction and how to guide [Quarto slides]. LMU Open Science Center. https://lmu-osc.github.io/teaching-material-for-novices/open-research-tools/preregistration-part-I\n\n\nPresenter Notes: The Creative Commons Attribution 4.0 International SA License, or CC BY-SA 4.0, allows others to copy, share, and adapt a work in any medium, including for commercial purposes. These permissions are broad and cannot be withdrawn as long as the license terms are followed. The main requirement is attribution: users must give appropriate credit to the original creator, provide a link to the license, and clearly indicate whether any changes were made, without implying endorsement by the original author. In addition, the ShareAlike condition means that if someone modifies or builds upon the work, the resulting material must be distributed under the same CC BY-SA 4.0 license, or a compatible one. Finally, users are not allowed to apply legal or technical restrictions, such as DRM, that would prevent others from exercising these same rights.\nCode snippets are dedicated to the public domain and licensed under a CC0 1.0 Creative Commons Universal License. You may use, modify, distribute, and sell the code snippets for any purpose, without permission or attribution. The code snippets are provided “as is”, without warranty of any kind."
+  },
+  {
     "objectID": "wrap-up/where-to-next/index.html",
     "href": "wrap-up/where-to-next/index.html",
     "title": "Where to next?",
@@ -1148,6 +1505,34 @@
       "Template folder for material creators",
       "FOR CONTENT CREATORS ONLY: Introduction to Topic"
     ]
+  },
+  {
+    "objectID": "open-research-principles/preregistration-part-I/index.html",
+    "href": "open-research-principles/preregistration-part-I/index.html",
+    "title": "Preregistration part I",
+    "section": "",
+    "text": "WarningCopy this template - do not edit directly\n\n\n\n\n\nThis is a template landing page with an example slide deck embedded within. Create your own folder and copy these materials (index file, slides qmd, images and assets folders) - do not edit the template directly. Get inspiration from other landing pages and completed slide decks. Delete this call-out box when the materials are final.\nClick here to see the materials in full screen"
+  },
+  {
+    "objectID": "open-research-principles/preregistration-part-I/index.html#about-these-materials",
+    "href": "open-research-principles/preregistration-part-I/index.html#about-these-materials",
+    "title": "Preregistration part I",
+    "section": "About these materials",
+    "text": "About these materials\n\n\n\n\n\n\nWarningCitation statement\n\n\n\n\n\nMiddleton, L. S. & Ihle, M. (2026). Preregistration part I: introduction and how to guide [Quarto slides]. LMU Open Science Center and FORRT. https://lmu-osc.github.io/teaching-material-for-novices/open-research-principles/preregistration-part-I\n\n\n\nWelcome! This workshop is intended to provide learners with an introduction to the context of why preregistration exists as an open science practice. The session first discusses key concepts and topics such as different research methodologies (e.g. qualitative, experimental, observational), confirmatory vs exploratory analysis, questionable research practices. The session then outlines the essential and recommended elements to include in a study preregistration, with resources to find templates by research method.\n\nWho are these materials for?\n\nEducators in higher education with or without familiarity with open research planning to teach open research to novices\nSelf-learners with no or limited familiarity with open research planning to develop and build up on their open research skills\n\n\n\nPrerequisites\n\n\n\n\nPrerequisite\nDescription\nWhere to find it\n\n\n\n\nR and RStudio installed\nLatest versions of both R and RStudio\nDownload RStudio\n\n\nBasic R skills\nIntroduction to R - Part I\nAccess here\n\n\nZotero\nReference Management Tool\nDownload Link\n\n\n\n\n\n\nLearning objectives:\nThis session aims to take learners from:\nAt the end of this session, you or your learners will be able to:\n\nRecognize the context of why preregistration exists as an open science practice\nIdentify the key components of a study preregistration\nDescribe the differences between study preregistration and registered reports"
+  },
+  {
+    "objectID": "open-research-principles/preregistration-part-I/index.html#download-materials",
+    "href": "open-research-principles/preregistration-part-I/index.html#download-materials",
+    "title": "Preregistration part I",
+    "section": "Download materials",
+    "text": "Download materials\n\nExport slides\nYou can export these slides as MS PowerPoint (.pptx - in progress) or pdf by clicking below. Note that basic formatting will be applied to the PowerPoint file.\n\n Download slides as PDF \n\n\nSupplementary files\n\n Download the example cheatsheet"
+  },
+  {
+    "objectID": "open-research-principles/preregistration-part-I/index.html#contributors-and-licence-details",
+    "href": "open-research-principles/preregistration-part-I/index.html#contributors-and-licence-details",
+    "title": "Preregistration part I",
+    "section": "Contributors and licence details",
+    "text": "Contributors and licence details\nCreator: Middleton, Sara Lil ( 0000-0001-5307-8029)\nReviewer: Ihle, Malika ( 0000-0002-3242-5981)\n\n\n\n\n\nThis work by Sara Lil Middleton and Malika Ihle is licensed under a Creative Commons Attribution 4.0 International SA License (CC-BY-SA 4.0)."
   },
   {
     "objectID": "open-research-principles/credible-research/index.html",
